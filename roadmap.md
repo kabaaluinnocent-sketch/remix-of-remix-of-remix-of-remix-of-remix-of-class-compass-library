@@ -54,6 +54,12 @@
 - [x] Include valid Google Drive and native Docs links in Beta listings, with provider previews and browser downloads.
 - [x] Verify 97 focused tests and real Google document browsing on phone and desktop: the 56-page handwriting workbook previews and downloads successfully.
 
+# Google Drive graduation dry run
+
+- [ ] Classify every retained Google document by source class/resource type and description/title subject, with explicit fallbacks and no catalog changes.
+- [ ] Verify the full placement set against the saved audit: 4,402 retained records (4,398 available and four review), with all non-Google providers untouched.
+- [ ] Review exact class, subject, resource-type and fallback counts before any permanent integration.
+
 # Asbat document access
 
 - [x] Correct Office/archive response types and browser download types; replace unreliable Asbat embeds with original-file controls.
