@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import urlparse, parse_qs
 
 root = Path(__file__).resolve().parent.parent
+excluded_ids = set(json.loads((root / 'src/data/freshflix/youtube-exclusions.json').read_text()))
 videos = {}
 for filename in sorted(glob.glob(str(root / 'src/data/new-documents/*.json'))):
     if filename.endswith('/index.json'):
@@ -21,7 +22,7 @@ for filename in sorted(glob.glob(str(root / 'src/data/new-documents/*.json'))):
             continue
         host = url.hostname
         key = url.path[1:] if host == 'youtu.be' else (parse_qs(url.query).get('v', [''])[0] if url.path == '/watch' else '') if host in ['youtube.com', 'www.youtube.com', 'm.youtube.com'] else ''
-        if not re.fullmatch(r'[\w-]{11}', key):
+        if not re.fullmatch(r'[\w-]{11}', key) or key in excluded_ids:
             continue
         title = re.sub(r'^\s*(?:\[VIDEO\]|VIDEO:)\s*', '', item.get('title', ''), flags=re.I).strip()
         video = videos.setdefault(key, {'id': key, 'title': '', 'categories': [], 'description': item.get('description', '')})
@@ -57,6 +58,8 @@ for video in videos.values():
 class_keys = {'Primary ' + word: f'p{i}' for i, word in enumerate(['One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'], 1)}
 for item in json.loads((root / 'src/data/freshflix/glorious-videos.json').read_text()):
     key = item['src']
+    if key in excluded_ids:
+        continue
     category = class_keys.get(item['class'], 'primary-general')
     subject = {'Maths': 'Mathematics', 'ICT': 'Computer Studies'}.get(item['category'], item['category'])
     tag = assignment(category, subject, item['topic'].strip())

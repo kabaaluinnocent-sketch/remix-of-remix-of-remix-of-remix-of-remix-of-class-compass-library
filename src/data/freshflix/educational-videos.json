@@ -3363,214 +3363,6 @@
     ]
   },
   {
-    "id": "y4lEqnrM7Cs",
-    "title": "TR. SABAN TUMWESIGYE – SCIENCE KAMPALA QUALITY PRIMARY SCHOOL",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Science",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Science",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "UGnFxlNXOe4",
-    "title": "Tr. KYOBWENGE DENIS – MATHEMATICS PERCENTAGES (lesson 1) KAMPALA QUALITY PRIMARY SCHOOL",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Mathematics",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Mathematics",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "TqVoA5i63aU",
-    "title": "TR. GODFREY OYET – SST (Lesson1) KAMPALA QUALITY PRIMARY SCHOOL",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Social Studies",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Social Studies",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "vn6kgRC4Qiw",
-    "title": "TR. SABAN TUMWESIGYE SCIENCE (Lesson2) KAMPALA QUALITY",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Science",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Science",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "7rWS4FKmxsU",
-    "title": "TR. DANIS KYOBWENGYE – MATHEMATICS (Lesson 2) KAMPALA QUALITY PRIMARY SCHOOL",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Mathematics",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Mathematics",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "zPNTC_mOGNg",
-    "title": "TR. GEOFREY TUSHABE – SST Vegetation in Africa (Lesson 1) KAMPALA QUALITY PRIMARY SCHOOL",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Social Studies",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Social Studies",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "nV_3WN9A-6M",
-    "title": "TR. KIMULI JULIUS – SST Climate in Africa (Lesson 1) KAMPALA QUALITY PRIMARY SCHOOL",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Social Studies",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Social Studies",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "jrQsk3HGDHI",
-    "title": "TR. MWANIKHA JOHN -SCIENCE (Excretory System Lesson 1) KAMPALA QUALITY PRIMARY SCHOOL",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Science",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Science",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "sBz95CcdoSA",
-    "title": "TR. ENSINIKWERI WILLY – MATHEMATICS (FINITE SYSTEM Lesson 2) KAMPALA QUALITY PRIMARY SCHOOL",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Mathematics",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Mathematics",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "KwoEl6NhFuQ",
-    "title": "TR. OYET GODFREY – SST (Nationalism and the Road to Independence Lesson2) KAMPALA QUALITY PRIMARY SCHOOL",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Social Studies",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Social Studies",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "Gqf3tlJPpGM",
-    "title": "Tr. SABAN TUMWESIGYE – SCIENCE LESSON 3 KAMPALA QUALITY PRIMARY SCHOOL",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Science",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Science",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "fWo-9s9lT-g",
-    "title": "TR. KIMULI JULIUS – SST Climate in Africa (Lesson 2) KAMPALA QUALITY PRIMARY SCHOOL",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Social Studies",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Social Studies",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "wYUbINPnUZk",
-    "title": "TR. EMANUEL MUGISHA MATH – FINITE SYSTEM (Lesson 3) KAMPALA QUALITY PRIMARY SCHOOL",
-    "categories": [
-      "p6"
-    ],
-    "description": "Primary Six — Mathematics",
-    "curriculum": [
-      {
-        "level": "primary",
-        "classKey": "p6",
-        "subject": "Mathematics",
-        "topic": ""
-      }
-    ]
-  },
-  {
     "id": "z33_UzYbyQQ",
     "title": "P.6 SCIENCE LESSON 1 MBUYA PARENTS SCHOOL",
     "categories": [
@@ -6724,7 +6516,7 @@
   },
   {
     "id": "h0-d5HHakXg",
-    "title": "Senior One — Lesson 393",
+    "title": "Senior One — Lesson 380",
     "categories": [
       "s1"
     ],
@@ -6740,7 +6532,7 @@
   },
   {
     "id": "G2qgSEXtyLg",
-    "title": "Senior One — Lesson 394",
+    "title": "Senior One — Lesson 381",
     "categories": [
       "s1"
     ],
@@ -6756,7 +6548,7 @@
   },
   {
     "id": "1ZV0Yg5Y0_0",
-    "title": "Senior One — Lesson 395",
+    "title": "Senior One — Lesson 382",
     "categories": [
       "s1"
     ],
@@ -6772,7 +6564,7 @@
   },
   {
     "id": "9VeoC6WlvFM",
-    "title": "Senior One — Lesson 396",
+    "title": "Senior One — Lesson 383",
     "categories": [
       "s1"
     ],
@@ -6788,7 +6580,7 @@
   },
   {
     "id": "HlziW4tyhdY",
-    "title": "Senior One — Lesson 397",
+    "title": "Senior One — Lesson 384",
     "categories": [
       "s1"
     ],
@@ -6804,7 +6596,7 @@
   },
   {
     "id": "p7alPAyWo80",
-    "title": "Senior One — Lesson 398",
+    "title": "Senior One — Lesson 385",
     "categories": [
       "s1"
     ],
@@ -6820,7 +6612,7 @@
   },
   {
     "id": "rLuTJF8J1d0",
-    "title": "Senior One — Lesson 399",
+    "title": "Senior One — Lesson 386",
     "categories": [
       "s1"
     ],
@@ -6836,7 +6628,7 @@
   },
   {
     "id": "J9BWa78VGZo",
-    "title": "Senior One — Lesson 400",
+    "title": "Senior One — Lesson 387",
     "categories": [
       "s1"
     ],
@@ -6852,7 +6644,7 @@
   },
   {
     "id": "eZ0-RvXB028",
-    "title": "Senior One — Lesson 401",
+    "title": "Senior One — Lesson 388",
     "categories": [
       "s1"
     ],
@@ -6868,7 +6660,7 @@
   },
   {
     "id": "WAIlMDs0FAY",
-    "title": "Senior One — Lesson 402",
+    "title": "Senior One — Lesson 389",
     "categories": [
       "s1"
     ],
@@ -6884,7 +6676,7 @@
   },
   {
     "id": "agVnDa7_rD0",
-    "title": "Senior One — Lesson 403",
+    "title": "Senior One — Lesson 390",
     "categories": [
       "s1"
     ],
@@ -6900,7 +6692,7 @@
   },
   {
     "id": "501oRib1XrQ",
-    "title": "Senior One — Lesson 404",
+    "title": "Senior One — Lesson 391",
     "categories": [
       "s1"
     ],
@@ -6916,7 +6708,7 @@
   },
   {
     "id": "u1-wHfggFHQ",
-    "title": "Senior One — Lesson 405",
+    "title": "Senior One — Lesson 392",
     "categories": [
       "s1"
     ],
@@ -6931,104 +6723,8 @@
     ]
   },
   {
-    "id": "ZIJWRB_SUPs",
-    "title": "Senior Two — Lesson 406",
-    "categories": [
-      "s2"
-    ],
-    "description": "Senior Two",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s2",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "KRKp4sG8U54",
-    "title": "Senior Two — Lesson 407",
-    "categories": [
-      "s2"
-    ],
-    "description": "Senior Two",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s2",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "6za2K95F4VE",
-    "title": "Senior Two — Lesson 408",
-    "categories": [
-      "s2"
-    ],
-    "description": "Senior Two",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s2",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "-Ne65JZE_f0",
-    "title": "Senior Two — Lesson 409",
-    "categories": [
-      "s2"
-    ],
-    "description": "Senior Two",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s2",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "RhahxkgNOu0",
-    "title": "Senior Two — Lesson 410",
-    "categories": [
-      "s2"
-    ],
-    "description": "Senior Two",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s2",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "PgZlfrAngW0",
-    "title": "Senior Two — Lesson 411",
-    "categories": [
-      "s2"
-    ],
-    "description": "Senior Two",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s2",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
     "id": "lo6QKOEUVaA",
-    "title": "Senior Two — Lesson 412",
+    "title": "Senior Two — Lesson 393",
     "categories": [
       "s2"
     ],
@@ -7044,7 +6740,7 @@
   },
   {
     "id": "ZQiedGR0VUI",
-    "title": "Senior Two — Lesson 413",
+    "title": "Senior Two — Lesson 394",
     "categories": [
       "s2"
     ],
@@ -7060,7 +6756,7 @@
   },
   {
     "id": "lBXlYxlis50",
-    "title": "Senior Two — Lesson 414",
+    "title": "Senior Two — Lesson 395",
     "categories": [
       "s2"
     ],
@@ -7076,7 +6772,7 @@
   },
   {
     "id": "lzk47LfcZFo",
-    "title": "Senior Two — Lesson 415",
+    "title": "Senior Two — Lesson 396",
     "categories": [
       "s2"
     ],
@@ -7092,7 +6788,7 @@
   },
   {
     "id": "K7YCAhyOP_8",
-    "title": "Senior Two — Lesson 416",
+    "title": "Senior Two — Lesson 397",
     "categories": [
       "s2"
     ],
@@ -7108,7 +6804,7 @@
   },
   {
     "id": "3VryhjLGN0A",
-    "title": "Senior Two — Lesson 417",
+    "title": "Senior Two — Lesson 398",
     "categories": [
       "s2"
     ],
@@ -7124,7 +6820,7 @@
   },
   {
     "id": "XspOBwgE4lo",
-    "title": "Senior Two — Lesson 418",
+    "title": "Senior Two — Lesson 399",
     "categories": [
       "s2"
     ],
@@ -7140,7 +6836,7 @@
   },
   {
     "id": "wH3MG34HkiM",
-    "title": "Senior Two — Lesson 419",
+    "title": "Senior Two — Lesson 400",
     "categories": [
       "s2"
     ],
@@ -7156,7 +6852,7 @@
   },
   {
     "id": "PeYxJXDBovo",
-    "title": "Senior Two — Lesson 420",
+    "title": "Senior Two — Lesson 401",
     "categories": [
       "s2"
     ],
@@ -7172,7 +6868,7 @@
   },
   {
     "id": "SQoo2XW5bfo",
-    "title": "Senior Two — Lesson 421",
+    "title": "Senior Two — Lesson 402",
     "categories": [
       "s2"
     ],
@@ -7188,7 +6884,7 @@
   },
   {
     "id": "q7ti0bKBLE8",
-    "title": "Senior Two — Lesson 422",
+    "title": "Senior Two — Lesson 403",
     "categories": [
       "s2"
     ],
@@ -7204,7 +6900,7 @@
   },
   {
     "id": "d88ltb90i8g",
-    "title": "Senior Three — Lesson 423",
+    "title": "Senior Three — Lesson 404",
     "categories": [
       "s3"
     ],
@@ -7220,7 +6916,7 @@
   },
   {
     "id": "AV_uqcGcb_w",
-    "title": "Senior Three — Lesson 424",
+    "title": "Senior Three — Lesson 405",
     "categories": [
       "s3"
     ],
@@ -7236,7 +6932,7 @@
   },
   {
     "id": "ic0K9FhDC1k",
-    "title": "Senior Three — Lesson 425",
+    "title": "Senior Three — Lesson 406",
     "categories": [
       "s3"
     ],
@@ -7252,7 +6948,7 @@
   },
   {
     "id": "c2WlGHt_5Cs",
-    "title": "Senior Three — Lesson 426",
+    "title": "Senior Three — Lesson 407",
     "categories": [
       "s3"
     ],
@@ -7268,7 +6964,7 @@
   },
   {
     "id": "TvsX_rnnqls",
-    "title": "Senior Three — Lesson 427",
+    "title": "Senior Three — Lesson 408",
     "categories": [
       "s3"
     ],
@@ -7284,7 +6980,7 @@
   },
   {
     "id": "kAakY5YZiyw",
-    "title": "Senior Three — Lesson 428",
+    "title": "Senior Three — Lesson 409",
     "categories": [
       "s3"
     ],
@@ -7300,7 +6996,7 @@
   },
   {
     "id": "HmMld3M4iS8",
-    "title": "Senior Three — Lesson 429",
+    "title": "Senior Three — Lesson 410",
     "categories": [
       "s3"
     ],
@@ -7316,23 +7012,7 @@
   },
   {
     "id": "tO0h17vSwoY",
-    "title": "Senior Three — Lesson 430",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "MvyLJwvt2a4",
-    "title": "Senior Three — Lesson 431",
+    "title": "Senior Three — Lesson 411",
     "categories": [
       "s3"
     ],
@@ -7348,423 +7028,7 @@
   },
   {
     "id": "kQSMmjj3aog",
-    "title": "Senior Three — Lesson 432",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "L8aOLun1kiA",
-    "title": "Senior Three — Lesson 433",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "_SgN9OyJLiQ",
-    "title": "Senior Three — Lesson 434",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "rqwjF_27Ro0",
-    "title": "Senior Three — Lesson 435",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "9xkSunB0i_o",
-    "title": "Senior Three — Lesson 436",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "4j0Occ4JORU",
-    "title": "Senior Three — Lesson 437",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "E1f9SRMUL0w",
-    "title": "Senior Three — Lesson 438",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "uXLSx0HY01M",
-    "title": "Senior Three — Lesson 439",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "Lkm_Gi8fdHM",
-    "title": "Senior Three — Lesson 440",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "nC1sgtGtn_E",
-    "title": "Senior Three — Lesson 441",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "n39wgk_fFko",
-    "title": "Senior Three — Lesson 442",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "SLhxoXLpNjI",
-    "title": "Senior Three — Lesson 443",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "-5QzsCAgLYQ",
-    "title": "Senior Three — Lesson 444",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "RnRW7ATODKU",
-    "title": "Senior Three — Lesson 445",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "oXSQJH89XnI",
-    "title": "Senior Three — Lesson 446",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "SMbt1sVaeBk",
-    "title": "Senior Three — Lesson 447",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "FWiZNBNzjGY",
-    "title": "Senior Three — Lesson 448",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "Jevi-CJrLOM",
-    "title": "Senior Three — Lesson 449",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "d7eYCOkVcdk",
-    "title": "Senior Three — Lesson 450",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "mBYEYkWH5o0",
-    "title": "Senior Three — Lesson 451",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "mpKgTNRzX7A",
-    "title": "Senior Three — Lesson 452",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "jSJtCUCuUXk",
-    "title": "Senior Three — Lesson 453",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "FEqgCK5HaHY",
-    "title": "Senior Three — Lesson 454",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "Lx_VyNr43Xc",
-    "title": "Senior Three — Lesson 455",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "a-WnwXwTbOU",
-    "title": "Senior Three — Lesson 456",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "aNn_60ASanA",
-    "title": "Senior Three — Lesson 457",
-    "categories": [
-      "s3"
-    ],
-    "description": "Senior Three",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s3",
-        "subject": "",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "18HGZVSH2UA",
-    "title": "Senior Three — Lesson 458",
+    "title": "Senior Three — Lesson 412",
     "categories": [
       "s3"
     ],
@@ -7780,7 +7044,7 @@
   },
   {
     "id": "UhD2UhmwHo8",
-    "title": "Senior Three — Lesson 459",
+    "title": "Senior Three — Lesson 413",
     "categories": [
       "s3"
     ],
@@ -7796,7 +7060,7 @@
   },
   {
     "id": "XWSagof5I7Q",
-    "title": "Senior Three — Lesson 460",
+    "title": "Senior Three — Lesson 414",
     "categories": [
       "s3"
     ],
@@ -7812,7 +7076,7 @@
   },
   {
     "id": "2yPFyG5c6AQ",
-    "title": "Senior Three — Lesson 461",
+    "title": "Senior Three — Lesson 415",
     "categories": [
       "s3"
     ],
@@ -7828,7 +7092,7 @@
   },
   {
     "id": "ST0IGUQWYuQ",
-    "title": "Senior Three — Lesson 462",
+    "title": "Senior Three — Lesson 416",
     "categories": [
       "s3"
     ],
@@ -7844,7 +7108,7 @@
   },
   {
     "id": "lBFvhJAB-Bs",
-    "title": "Senior Three — Lesson 463",
+    "title": "Senior Three — Lesson 417",
     "categories": [
       "s3"
     ],
@@ -7860,7 +7124,7 @@
   },
   {
     "id": "_hSEHVRGLlM",
-    "title": "Senior Three — Lesson 464",
+    "title": "Senior Three — Lesson 418",
     "categories": [
       "s3"
     ],
@@ -8398,22 +7662,6 @@
         "level": "secondary",
         "classKey": "s4",
         "subject": "Physics",
-        "topic": ""
-      }
-    ]
-  },
-  {
-    "id": "NacdmfP3muw",
-    "title": "STANDARD HIGH SCHOOL ZZANA S 3 & S 4 CHEMSTRY SULPHUR & ITS COMPOUNDS EPISODE 3B",
-    "categories": [
-      "s4"
-    ],
-    "description": "Senior Four — Other Subjects",
-    "curriculum": [
-      {
-        "level": "secondary",
-        "classKey": "s4",
-        "subject": "",
         "topic": ""
       }
     ]

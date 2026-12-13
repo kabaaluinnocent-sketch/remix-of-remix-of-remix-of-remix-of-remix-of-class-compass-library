@@ -1,14 +1,20 @@
 import { describe, it, expect } from 'vitest';
 import { educationalVideos, educationGroups, findEducationGroup, educationCard, interleaveEducation, filterEducationVideos, educationFilterOptions } from '@/lib/freshflix/educational-videos';
 import glorious from '@/data/freshflix/glorious-videos.json';
+import excludedIds from '@/data/freshflix/youtube-exclusions.json';
 import { youtubeLesson } from '@/lib/youtube-links';
 import { githubPagesPaths } from '../../../scripts/github-pages-config';
 
 describe('Fresh TV educational catalog', () => {
   it('imports only valid individual YouTube videos, once per ID', () => {
-    expect(educationalVideos.length).toBe(2491);
-    expect(new Set(educationalVideos.map(v => v.id)).size).toBe(2491);
+    expect(educationalVideos.length).toBe(2444);
+    expect(new Set(educationalVideos.map(v => v.id)).size).toBe(2444);
     expect(educationalVideos.every(v => youtubeLesson(`https://youtu.be/${v.id}`))).toBe(true);
+  });
+  it('never reintroduces explicitly excluded YouTube IDs into Fresh TV', () => {
+    expect(excludedIds).toHaveLength(47);
+    const ids = new Set(educationalVideos.map(v => v.id));
+    for (const id of excludedIds) expect(ids.has(id)).toBe(false);
   });
   it.each([['nursery', 'baby'], ['primary', 'p6'], ['secondary', 's2']])('includes %s videos from %s', (level, category) => {
     const expected = educationalVideos.filter(v => v.categories.includes(category)).map(v => v.id);

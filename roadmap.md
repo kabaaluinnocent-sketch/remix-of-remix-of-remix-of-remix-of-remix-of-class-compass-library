@@ -13,7 +13,9 @@
 
 - [x] Audit all 510 current Beta YouTube lesson links: 462 available, 47 repeated 403, one repeated 400; safe-pruning dry run found zero repeated 404/410 removals. Preserve all records, save audit evidence, and verify 17 Python and 24 catalog/menu tests.
 - [x] Audit all 4,484 Google links without credentials: 4,398 available, 82 restricted, four timeouts; no confirmed missing.
-- [ ] Exclude exactly 82 audited Google access barriers with a restoration archive; retain all 510 YouTube links and four Google timeouts, rebuild Beta counts/menu and verify pruning safety and listings.
+- [x] Exclude exactly 82 audited Google access barriers with a restoration archive; retain four Google timeouts.
+- [x] Exclude and archive the 48 explicitly approved YouTube review records; regenerate Beta counts/menu and Fresh TV snapshots without reintroducing excluded IDs.
+- [x] Verify 35 Python safety/audit tests and 40 catalog/menu tests, exact preservation of all nonexcluded records and four Google timeouts, desktop available-lesson search, excluded lesson fallback, and the refreshed 360px collection.
 
 # TutorView metadata recovery
 

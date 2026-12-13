@@ -35,6 +35,7 @@ use the editor.
 - Targeted audits use repeatable exact-host filters but retain the complete catalog snapshot in reports, so pruning cannot affect unaudited providers.
 - Public Google audits need no account connection; inspect bounded GET bodies and sign-in redirects, classify repeated Google 404/410 as unavailable rather than confirmed missing, because private files can be hidden behind 404.
 - Google access-barrier exclusions require explicit opt-in, an exact expected count, the full matching audit snapshot, and archived removed records; keep review/unavailable and non-Google restrictions so uncertainty never becomes deletion evidence.
+- Explicit YouTube review exclusions use scripts/exclude-reviewed-youtube.py with a full matching snapshot, exact count and restoration archive; the educational snapshot builder respects src/data/freshflix/youtube-exclusions.json across all sources to prevent reintroduction. These exclusions are not confirmed deletion evidence.
 - Preserve the repository application's routes, shared library/Fresh TV/radio shell, styles, and public catalogs; the user requested the app, not GitHub's page.
 - Keep target TanStack and platform configuration versions unchanged when merging source dependencies, to retain hosting compatibility.
 - Import immutable international station snapshots through real, size-bounded JSON modules instead of custom virtual Vite modules, because the preview SSR resolver does not support those virtual modules.
