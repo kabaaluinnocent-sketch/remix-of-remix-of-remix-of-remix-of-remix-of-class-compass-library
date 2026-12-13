@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-13T07:25:30.167696+00:00",
+  "totalDocuments": 60277,
+  "uniqueUrls": 60277,
+  "counts": {
+    "not_checked": 55793,
+    "available": 4398,
+    "review": 4,
+    "restricted": 82
+  },
+  "hosts": {
+    "api.tutorview.net": {
+      "not_checked": 11618
+    },
+    "docs.google.com": {
+      "available": 113,
+      "review": 2,
+      "restricted": 1
+    },
+    "drive.google.com": {
+      "available": 4217,
+      "review": 2,
+      "restricted": 81
+    },
+    "drive.usercontent.google.com": {
+      "available": 68
+    },
+    "exoticnotes.com": {
+      "not_checked": 5583
+    },
+    "sharebility.b-cdn.net": {
+      "not_checked": 4724
+    },
+    "sharebility.net": {
+      "not_checked": 1148
+    },
+    "teacher.ac": {
+      "not_checked": 3748
+    },
+    "www.asbatdigitallibrary.org": {
+      "not_checked": 24778
+    },
+    "www.mukalele.net": {
+      "not_checked": 3684
+    },
+    "www.youtube.com": {
+      "not_checked": 48
+    },
+    "youtu.be": {
+      "not_checked": 460
+    },
+    "youtube.com": {
+      "not_checked": 2
+    }
+  },
+  "catalogModified": false
+}

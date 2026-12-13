@@ -1,0 +1,38 @@
+import { readSectionTheme, syncSectionTheme } from '@/lib/theme';
+import { useEffect, useLayoutEffect, useState } from 'react';
+import { ArrowUp, Moon, Sun } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+
+// Only a device preference is stored here; music and catalog data stay unchanged.
+export function ThemeToggle() {
+  const [theme, setTheme] = useState<'dark' | 'light'>('dark');
+  useLayoutEffect(() => {
+    const initial = readSectionTheme('radio');
+    setTheme(initial);
+    syncSectionTheme('radio', initial);
+  }, []);
+  const toggle = () => {
+    const next = theme === 'dark' ? 'light' : 'dark';
+    setTheme(next);
+    syncSectionTheme('radio', next);
+    try { localStorage.setItem('ugatunes-theme', next); } catch { /* Optional preference persistence. */ }
+  };
+  const label = theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
+  return <Button variant="ghost" size="icon" className="shrink-0" onClick={toggle} aria-label={label} title={label}>
+    {theme === 'dark' ? <Sun /> : <Moon />}
+  </Button>;
+}
+
+export function BackToTop() {
+  const [visible, setVisible] = useState(false);
+  useEffect(() => {
+    const update = () => setVisible(window.scrollY > 300);
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    return () => window.removeEventListener('scroll', update);
+  }, []);
+  if (!visible) return null;
+  return <Button variant="default" size="icon" className="back-to-top" aria-label="Back to top" title="Back to top" onClick={() => {
+    window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+  }}><ArrowUp className="back-to-top-arrow" /></Button>;
+}

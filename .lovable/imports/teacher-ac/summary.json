@@ -1,0 +1,25 @@
+{
+  "sourcePages": 67,
+  "fetchedPages": 67,
+  "failedPages": [],
+  "emptyPages": [
+    "https://teacher.ac/o-level-resources-set-2/"
+  ],
+  "sourceLinks": 3756,
+  "placements": 3748,
+  "uniqueLinkedFiles": 3748,
+  "duplicatePlacements": 0,
+  "rejectedFileLinks": 0,
+  "placementsByClass": {
+    "p1": 15,
+    "p2": 26,
+    "p3": 50,
+    "p4": 30,
+    "p5": 36,
+    "p6": 29,
+    "p7": 48,
+    "primary": 3421,
+    "secondary-o-level": 79,
+    "top": 14
+  }
+}

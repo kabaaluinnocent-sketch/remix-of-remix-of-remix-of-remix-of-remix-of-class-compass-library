@@ -1,0 +1,62 @@
+{
+  "source": "https://github.com/Fresh-Teacher/remix-of-remix-of-remix-of-remix-of-class-compass-library-6a5a7aec",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "Repository main commit 603f33e5",
+      "outcome": "Import all application routes and existing design",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "catalog records",
+      "source": "Bundled library and music catalogs",
+      "outcome": "Preserve bundled catalogs and external content sources",
+      "status": "verified",
+      "next_action": "None for code import; original public content sources retained."
+    },
+    {
+      "capability": "external asset bytes",
+      "source": "621 asset pointers served from the source asset host, plus bundled public assets",
+      "outcome": "Preserve public assets and pointers unchanged",
+      "status": "verified",
+      "next_action": "None; a few third-party station logos fail to load from their own hosts."
+    },
+    {
+      "capability": "external providers",
+      "source": "TMDB and public media sources",
+      "outcome": "Preserve; TMDB credential verification pending",
+      "status": "partially_verified",
+      "next_action": "TMDB key supplied and live response confirmed; third-party audio/video playback not exercised."
+    },
+    {
+      "capability": "public endpoints",
+      "source": "/api/public/movie-data and /sitemap.xml",
+      "outcome": "Preserve endpoint behavior",
+      "status": "verified",
+      "next_action": "TMDB key supplied and live response confirmed; third-party audio/video playback not exercised."
+    },
+    {
+      "capability": "auth identities",
+      "source": "No account authentication call sites or database schema detected",
+      "outcome": "No account migration detected",
+      "status": "not_applicable",
+      "next_action": "No source account system or database detected; source browser-only preferences retained."
+    },
+    {
+      "capability": "cutover",
+      "source": "Existing source canonical address and external callers",
+      "outcome": "New published address not yet available",
+      "status": "pending",
+      "next_action": "Publish to obtain the final address, then update canonical address and external movie-data callers if moving them."
+    },
+    {
+      "capability": "verification",
+      "source": "Source tests and browser checks",
+      "outcome": "Build OK; 103 of 106 test files pass (671 tests). 19 tests in github-pages, sitemap and educational-videos fail with \"Static page limit exceeded\" from scripts/github-pages-config.ts, unchanged from the source and limited to the GitHub Pages export list. Library, Fresh Radio, Fresh TV, search and live directories opened on desktop and phone.",
+      "status": "partially_verified",
+      "next_action": "Owner decides whether to raise the GitHub Pages static page limit; TMDB-backed movie details and external playback unverified."
+    }
+  ],
+  "commit": "603f33e5"
+}

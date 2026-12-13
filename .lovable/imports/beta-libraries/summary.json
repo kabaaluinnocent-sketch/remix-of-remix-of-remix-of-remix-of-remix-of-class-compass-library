@@ -1,0 +1,16 @@
+[
+  {
+    "site": "exoticnotes",
+    "uniqueLinkedFiles": 5583,
+    "addedPlacements": 5583,
+    "recordsWithoutUsableFileLinks": 0
+  },
+  {
+    "site": "tutorview",
+    "uniqueLinkedFiles": 11618,
+    "addedPlacements": 11618,
+    "duplicatePlacementsSkipped": 907,
+    "recordsWithoutUsableFileLinks": 0,
+    "recoveredMetadataRecords": 223
+  }
+]

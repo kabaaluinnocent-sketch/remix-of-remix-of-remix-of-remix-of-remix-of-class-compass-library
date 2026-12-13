@@ -1,0 +1,27 @@
+{
+  "dryRun": false,
+  "auditedDocuments": 60277,
+  "removed": 82,
+  "confirmedMissingRemoved": 0,
+  "restrictedGoogleExcluded": 82,
+  "remaining": 60195,
+  "affectedCategories": 16,
+  "removedByCategory": {
+    "p1-past-papers": 2,
+    "p5-notes": 2,
+    "p7": 3,
+    "p7-past-papers": 2,
+    "packages-p1": 1,
+    "packages-p3": 2,
+    "packages-p7": 1,
+    "packages-s4": 1,
+    "s1-past-papers": 1,
+    "s2-past-papers": 2,
+    "s3": 1,
+    "s3-notes": 2,
+    "s4": 8,
+    "s4-notes": 7,
+    "s4-past-papers": 44,
+    "tertiary": 3
+  }
+}
